@@ -60,47 +60,46 @@ React와 TypeScript로 작업하고, AI소프트웨어공학을 전공하며 백
 
 ## 🗂 Other Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-#### 🎬 OzFlix
+### 🎬 OzFlix
 TMDB API 기반 영화 탐색 서비스
 
-- 디바운스 검색
-- 무한 스크롤
+- 디바운스를 적용한 검색
+- 무한 스크롤로 이어지는 목록
 - 소셜 로그인과 찜하기 (Supabase)
-- 반응형 화면
+- 모바일까지 맞춘 반응형 화면
 
-`React` `Tailwind` `Supabase`
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-</td>
-<td width="33%" valign="top">
+<br/>
 
-#### 💰 가계부
+### 💰 가계부
 AG Grid로 만든 수입과 지출 관리
 
 - 엑셀 가져오기와 내보내기
 - 변경 이력 관리
 - 많은 데이터를 다루는 표 최적화
 
-`React` `TypeScript` `AG Grid`
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![AG Grid](https://img.shields.io/badge/AG_Grid-0B2545?style=flat-square&logoColor=white)
+![json--server](https://img.shields.io/badge/json--server-000000?style=flat-square&logo=json&logoColor=white)
 
-</td>
-<td width="33%" valign="top">
+<br/>
 
-#### 📍 맛집 지도
+### 📍 맛집 지도
 네이버 지도 기반 주변 맛집 탐색
 
 - 현재 위치 기반 탐색
 - 지도와 연동된 모달
 - Framer Motion 애니메이션
 
-`React` `TypeScript` `Framer Motion`
-
-</td>
-</tr>
-</table>
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![Naver Maps](https://img.shields.io/badge/Naver_Maps-03C75A?style=flat-square&logo=naver&logoColor=white)
 
 <br/>
 
