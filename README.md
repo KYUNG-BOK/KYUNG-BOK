@@ -47,7 +47,6 @@ React와 TypeScript로 작업하고, AI소프트웨어공학을 전공하며 백
 | **품명 정리** | 플랫폼마다 다른 상품명을 규칙으로 1차 정리하고, 남은 것은 화면에서 대표 품목으로 묶기 |
 | **보안** | 2단계 인증(TOTP), 역할별 접근 제어(RLS), 보관 기간이 지난 개인정보 자동 파기 |
 
-**Tech** &nbsp;
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
